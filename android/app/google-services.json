@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "477039504081",
+    "firebase_url": "https://rapirun-4aebe-default-rtdb.firebaseio.com",
+    "project_id": "rapirun-4aebe",
+    "storage_bucket": "rapirun-4aebe.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:477039504081:android:5e3896600382e5a9f933f0",
+        "android_client_info": {
+          "package_name": "com.rapipartner.appzeto"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAsjv469fmJAGBR5fnRHSvJ1VDvY6mk_wY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:477039504081:android:fc9dcb1dcb990268f933f0",
+        "android_client_info": {
+          "package_name": "com.rapirun.appzeto"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAsjv469fmJAGBR5fnRHSvJ1VDvY6mk_wY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

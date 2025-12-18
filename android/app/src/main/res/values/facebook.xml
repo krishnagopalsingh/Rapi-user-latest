@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Replace with your actual Facebook App ID -->
+    <string name="facebook_app_id">1047069860687444</string>
+    <!-- Replace with your actual Facebook Client Token -->
+    <string name="facebook_client_token">93dd5edc6e0b97d87f112e0ff773c292</string>
+</resources>
